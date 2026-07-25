@@ -1,0 +1,143 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #fff;
+  color: #202124;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(180deg, #fbfbfb 0%, #f1f3f4 100%);
+}
+
+.page-shell {
+  width: min(100%, 720px);
+  padding: 64px 24px 32px;
+  text-align: center;
+}
+
+.logo-area {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.2rem;
+  margin-bottom: 40px;
+  font-size: clamp(4rem, 5vw, 6rem);
+  line-height: 1;
+}
+
+.letter {
+  font-weight: 700;
+  letter-spacing: -.05em;
+}
+
+.letter-g { color: #4285f4; }
+.letter-o1 { color: #ea4335; }
+.letter-o2 { color: #fbbc05; }
+.letter-g2 { color: #4285f4; }
+.letter-l { color: #34a853; }
+.letter-e { color: #ea4335; }
+
+.search-form {
+  display: grid;
+  gap: 24px;
+}
+
+.search-box {
+  position: relative;
+  background: white;
+  border: 1px solid #dfe1e5;
+  border-radius: 999px;
+  padding: 12px 16px;
+  transition: box-shadow 200ms ease, border-color 200ms ease, transform 200ms ease;
+}
+
+.search-box:hover,
+.search-box:focus-within {
+  border-color: rgba(32, 33, 36, 0.3);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.12);
+  transform: translateY(-1px);
+}
+
+.search-icon {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #9aa0a6;
+  font-size: 1rem;
+}
+
+#search-input {
+  width: 100%;
+  border: none;
+  outline: none;
+  padding: 10px 16px 10px 42px;
+  font-size: 1rem;
+  color: #202124;
+  background: transparent;
+}
+
+#search-input::placeholder {
+  color: #5f6368;
+}
+
+.button-row {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.action-btn {
+  min-width: 150px;
+  padding: 10px 18px;
+  border: 1px solid #f8f9fa;
+  border-radius: 4px;
+  background: #f8f9fa;
+  color: #3c4043;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background 160ms ease, border-color 160ms ease, transform 160ms ease, box-shadow 160ms ease;
+}
+
+.action-btn:hover {
+  background: #f1f3f4;
+  border-color: #dadce0;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 6px rgba(60,64,67,0.15);
+}
+
+.action-btn:active {
+  transform: translateY(0);
+}
+
+.lucky-btn {
+  background: transparent;
+}
+
+
+@media (max-width: 520px) {
+  .page-shell {
+    padding-top: 40px;
+  }
+  .button-row {
+    flex-direction: column;
+    align-items: center;
+  }
+  .action-btn {
+    width: 100%;
+    max-width: 320px;
+  }
+}

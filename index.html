@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Google</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page-shell">
+    <div class="logo-area" role="img" aria-label="Google logo">
+      <span class="letter letter-g">G</span>
+      <span class="letter letter-o1">o</span>
+      <span class="letter letter-o2">o</span>
+      <span class="letter letter-g2">g</span>
+      <span class="letter letter-l">l</span>
+      <span class="letter letter-e">e</span>
+    </div>
+
+    <form id="search-form" class="search-form" novalidate>
+      <div class="search-box">
+        <span class="search-icon" aria-hidden="true">🔎</span>
+        <input id="search-input" type="text" name="q" autocomplete="off" placeholder="Buscar en Google o escribir una URL" aria-label="Buscar" />
+      </div>
+      <div class="button-row">
+        <button type="submit" class="action-btn">Buscar con Google</button>
+        <button type="button" class="action-btn lucky-btn" id="lucky-btn">Me siento con suerte</button>
+      </div>
+    </form>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
